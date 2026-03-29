@@ -1,8 +1,22 @@
 # 🦸‍♂️ Assignment 03 — Hero IO
 
+## App Name
+Hero IO
+
+## Description
+Hero IO is a polished app marketplace UI built with React and Tailwind CSS. It features responsive pages for Home, Apps, Installation, and App Details, plus live search, sorting, localStorage install state, and a responsive Recharts review chart.
+
+## Technologies
+- React
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Recharts
+- Lucide React
+- React Hot Toast
+- localStorage
 
 ---
-
 
 # 🐣 Basic Requirements
 
