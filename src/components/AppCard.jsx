@@ -9,12 +9,12 @@ const formatDownloads = (downloads) => {
 
 const AppCard = ({ app, onClick }) => {
   return (
-    <div className="card-hover group" onClick={onClick}>
+    <div className="card-hover group min-w-0" onClick={onClick}>
       <div className="overflow-hidden rounded-[28px] bg-slate-100">
         <img
           src={app.image}
           alt={app.title}
-          className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+          className="w-full h-48 sm:h-56 object-cover group-hover:scale-105 transition-transform duration-300"
         />
       </div>
       <div className="p-5">

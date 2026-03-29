@@ -46,12 +46,12 @@ const Apps = () => {
           </p>
         </div>
 
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-4 mb-10">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-center justify-between mb-10">
           <div className="text-slate-900 font-semibold">
             <span className="text-xl">{filteredApps.length}</span> Apps Found
           </div>
 
-          <div className="w-full lg:max-w-md relative">
+          <div className="w-full lg:max-w-md relative min-w-0">
             <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
               type="search"
@@ -62,16 +62,16 @@ const Apps = () => {
             />
           </div>
 
-          <div className="flex items-center space-x-3">
-            <label htmlFor="sort" className="text-sm text-slate-600 hidden sm:inline-block">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 w-full sm:w-auto">
+            <label htmlFor="sort" className="text-sm text-slate-600">
               Sort By
             </label>
-            <div className="relative">
+            <div className="relative w-full sm:w-auto">
               <select
                 id="sort"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="appearance-none pl-4 pr-10 py-3 rounded-2xl border border-slate-200 bg-white shadow-sm text-slate-700 focus:border-blue-500 focus:outline-none"
+                className="w-full sm:w-auto appearance-none pl-4 pr-10 py-3 rounded-2xl border border-slate-200 bg-white shadow-sm text-slate-700 focus:border-blue-500 focus:outline-none"
               >
                 {sortOptions.map((option) => (
                   <option key={option.value} value={option.value}>

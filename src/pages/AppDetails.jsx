@@ -83,7 +83,7 @@ const AppDetails = () => {
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="rounded-3xl bg-slate-50 p-5 border border-slate-200">
                   <p className="text-sm text-slate-500">Rating</p>
                   <p className="text-3xl font-semibold flex items-center gap-2 text-slate-900">

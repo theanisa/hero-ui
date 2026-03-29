@@ -42,11 +42,11 @@ const Installation = () => {
           </p>
         </div>
 
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-4 mb-8">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-center justify-between mb-8">
           <div className="text-slate-900 font-semibold text-lg">
             {installedApps.length} Apps Found
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 w-full sm:w-auto">
             <label htmlFor="sort-downloads" className="text-sm text-slate-600">
               Sort By Downloads
             </label>
@@ -54,7 +54,7 @@ const Installation = () => {
               id="sort-downloads"
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm focus:border-blue-500 focus:outline-none"
+              className="w-full sm:w-auto rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm focus:border-blue-500 focus:outline-none"
             >
               <option value="high-low">High-Low</option>
               <option value="low-high">Low-High</option>

@@ -15,10 +15,10 @@ const Home = () => {
           <p className="text-sm uppercase tracking-[0.5em] text-purple-600 font-semibold mb-6">
             HERO.IO
           </p>
-          <h1 className="text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
             We Build <span className="text-purple-600">Productive</span> Apps
           </h1>
-          <p className="text-gray-500 text-lg md:text-xl mt-6 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-gray-500 text-base sm:text-lg md:text-xl mt-6 leading-relaxed max-w-3xl mx-auto">
             At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. Our goal is to turn your ideas into digital experiences that truly make an impact.
           </p>
 
