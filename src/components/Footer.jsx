@@ -1,3 +1,5 @@
+import footerLogo from '../../assets/logo.png'
+
 const Footer = () => {
   return (
     <footer className="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-12 mt-20">
@@ -5,7 +7,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-3 mb-6">
-              <img src="../assets/logo.png" alt="Hero IO" className="h-12 w-12" />
+              <img src={footerLogo} alt="Hero IO" className="h-12 w-12" />
               <h3 className="text-2xl font-bold bg-gradient-to-r from-primary-400 to-blue-400 bg-clip-text text-transparent">
                 Hero IO
               </h3>

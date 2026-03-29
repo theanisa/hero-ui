@@ -1,4 +1,5 @@
 import { Star } from 'lucide-react'
+import downloadsIcon from '../../assets/icon-downloads.png'
 
 const formatDownloads = (downloads) => {
   if (downloads >= 1_000_000_000) return `${(downloads / 1_000_000_000).toFixed(1)}B`
@@ -23,7 +24,7 @@ const AppCard = ({ app, onClick }) => {
         </h3>
         <div className="flex items-center justify-between gap-4 text-sm text-slate-500">
           <div className="inline-flex items-center gap-2">
-            <img src="/assets/icon-downloads.png" alt="Downloads" className="w-4 h-4" />
+            <img src={downloadsIcon} alt="Downloads" className="w-4 h-4" />
             <span>{formatDownloads(app.downloads)}</span>
           </div>
           <div className="inline-flex items-center gap-1">

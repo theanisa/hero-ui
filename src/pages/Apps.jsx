@@ -17,6 +17,10 @@ const Apps = () => {
   const [sortBy, setSortBy] = useState('high-low')
 
   useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, [])
+
+  useEffect(() => {
     setSearchLoading(true)
     const timer = setTimeout(() => {
       const matched = appsData.filter((app) =>

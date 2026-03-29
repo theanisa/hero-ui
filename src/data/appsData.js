@@ -1,7 +1,9 @@
+const asset = (filename) => new URL(`../../assets/${filename}`, import.meta.url).href
+
 export const appsData = [
   {
     "id": 1,
-    "image": "/assets/demo-app (1).webp",
+    "image": asset('demo-app (1).webp'),
     "title": "Forest: Focus for Productivity",
     "companyName": "Hero Labs",
     "description": "Stay focused and grow your productivity with an immersive timer experience.",
@@ -19,7 +21,7 @@ export const appsData = [
   },
   {
     "id": 2,
-    "image": "/assets/demo-app (2).webp",
+    "image": asset('demo-app (2).webp'),
     "title": "SmPlan: ToDo List With Reminder",
     "companyName": "Hero Labs",
     "description": "A minimal todo list app with smart reminders and easy scheduling.",
@@ -37,7 +39,7 @@ export const appsData = [
   },
   {
     "id": 3,
-    "image": "/assets/demo-app (3).webp",
+    "image": asset('demo-app (3).webp'),
     "title": "FLIP: Focus Timer For Study",
     "companyName": "Hero Labs",
     "description": "A beautiful study timer that helps you maintain concentration sessions.",
@@ -55,7 +57,7 @@ export const appsData = [
   },
   {
     "id": 4,
-    "image": "/assets/demo-app (4).webp",
+    "image": asset('demo-app (4).webp'),
     "title": "Pomocat: Cute Pomodoro Timer",
     "companyName": "Hero Labs",
     "description": "A cute pomodoro timer with motivating visuals and progress tracking.",
@@ -73,7 +75,7 @@ export const appsData = [
   },
   {
     "id": 5,
-    "image": "/assets/demo-app (5).webp",
+    "image": asset('demo-app (5).webp'),
     "title": "Time Planner: Schedule & Tasks",
     "companyName": "Hero Labs",
     "description": "Plan every hour of your day with a smart organizer built for efficiency.",
@@ -91,7 +93,7 @@ export const appsData = [
   },
   {
     "id": 6,
-    "image": "/assets/demo-app (6).webp",
+    "image": asset('demo-app (6).webp'),
     "title": "Morning Habits: Daily Routine",
     "companyName": "Hero Labs",
     "description": "Build productive habits with personalized streaks and reminders.",
@@ -109,7 +111,7 @@ export const appsData = [
   },
   {
     "id": 7,
-    "image": "/assets/demo-app (1).webp",
+    "image": asset('demo-app (1).webp'),
     "title": "Focus Plant: Pomodoro Forest",
     "companyName": "Hero Labs",
     "description": "Grow a virtual forest while you stay focused and avoid distractions.",
@@ -127,7 +129,7 @@ export const appsData = [
   },
   {
     "id": 8,
-    "image": "/assets/demo-app (2).webp",
+    "image": asset('demo-app (2).webp'),
     "title": "Alarmy: Alarm Clock & Sleep",
     "companyName": "Hero Labs",
     "description": "Wake up right with intelligent bedtime reminders and alarm presets.",
@@ -145,7 +147,7 @@ export const appsData = [
   },
   {
     "id": 9,
-    "image": "/assets/demo-app (3).webp",
+    "image": asset('demo-app (3).webp'),
     "title": "TrackFlow: Workflow Manager",
     "companyName": "Hero Labs",
     "description": "Track your tasks, projects and team progress in one elegant workspace.",
@@ -163,7 +165,7 @@ export const appsData = [
   },
   {
     "id": 10,
-    "image": "/assets/demo-app (4).webp",
+    "image": asset('demo-app (4).webp'),
     "title": "DailyNotes: Quick Notepad",
     "companyName": "Hero Labs",
     "description": "Capture ideas instantly with a beautifully simple notes app.",
@@ -181,7 +183,7 @@ export const appsData = [
   },
   {
     "id": 11,
-    "image": "/assets/demo-app (5).webp",
+    "image": asset('demo-app (5).webp'),
     "title": "HabitFlow: Routine Tracker",
     "companyName": "Hero Labs",
     "description": "Build better habits with a routine tracker and streak rewards.",
@@ -199,7 +201,7 @@ export const appsData = [
   },
   {
     "id": 12,
-    "image": "/assets/demo-app (6).webp",
+    "image": asset('demo-app (6).webp'),
     "title": "FocusPulse: Concentration Coach",
     "companyName": "Hero Labs",
     "description": "A focus coach designed to help you stay productive and get more done.",

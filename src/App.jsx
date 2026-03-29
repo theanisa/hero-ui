@@ -17,6 +17,7 @@ function AppRoutes() {
   const initialRender = useRef(true)
 
   useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
     if (initialRender.current) {
       initialRender.current = false
       return
